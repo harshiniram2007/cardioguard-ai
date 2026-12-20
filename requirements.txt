@@ -1,0 +1,9 @@
+streamlit
+scikit-learn
+pandas
+numpy
+cryptography
+fpdf2
+deep-translator
+gTTS
+SpeechRecognition
