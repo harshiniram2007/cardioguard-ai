@@ -1,0 +1,5 @@
+cardio.db
+secret.key
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
